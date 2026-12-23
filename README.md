@@ -20,12 +20,6 @@ This application simulates a complete commercial food delivery ecosystem, suppor
 * **Backend:** Node.js, Express.js
 * **Database & Architecture:** Relational database schema with RESTful API routing
 
-## 👥 Team & Credits
-Developed with an amazing team for TECHNIZEN 2K26:
-* Shaik Hanishma
-* Mohammad Sumaira Anjum
-* Shaik Neeha
-* Kancharla Sai Swapna
 
 ## ⚙️ Getting Started Locally
 1. Clone the repository:
